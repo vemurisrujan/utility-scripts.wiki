@@ -82,8 +82,7 @@ Set-MsolDomainAuthentication `
 
 ```
 5. Verify federation is active and test an SSO sign-in with a test user.
-
-    1. Check domain state:
+  - Check domain state:
 
 ```Powershell
 
@@ -92,5 +91,6 @@ Get-MsolDomain -DomainName yourdomain.com
 Get-MsolDomainFederationSettings -DomainName yourdomain.com
 
 ```
-   2. Test user sign-in: create a test user with UPN in the domain (or use existing), ensure they have a license, then attempt browser sign-in to Microsoft 365 — you should be redirected to the IdP.
+   - Test user sign-in: create a test user with UPN in the domain (or use existing), ensure they have a license, then attempt browser sign-in to Microsoft 365 — you should be redirected to the IdP.
+
 
